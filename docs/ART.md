@@ -1,0 +1,12 @@
+# Nightfall title artwork
+
+Generated with the built-in imagegen tool. The WebP delivery copy lives in `apps/web/public/nightfall.webp`. The in-game city is generated independently.
+
+## Prompt
+
+Use case: stylized-concept
+Asset type: Full bleed 16:9 landscape AAA video game main menu BACKGROUND KEY ART ONLY, 2048x1152. No type or interface.
+Primary request: Exquisite cinematic sci-fi open-world game cover art, hand-painted digital environment concept illustration with very crisp detailing and rich atmospheric depth. One striking solitary adult cyberpunk developer seen from BEHIND standing on the edge of a rain slick high rooftop on the RIGHT at 72% of frame width, gazing out across a breathtaking sprawling futuristic neon city of software at blue hour. Seen from head down to boots, fills about 53% of the image HEIGHT, feet at 87% down. Strong rim-lit memorable silhouette. Black oversized technical bomber jacket with hood UP, intricate layered seams, utility straps, dark cargo trousers, sneakers. An iconic vivid glowing cyan git branch symbol (simple fork line connecting three hollow circle nodes) on the back of their jacket like an illuminated embroidered patch. No weapons.
+Scene: On the right two thirds, a deep canyon of richly detailed staggered megatowers and spires disappearing into vivid electric teal and periwinkle blue atmospheric haze in the distance, tiny lit windows, a few large neon cyan and violet abstract hologram billboards with programming glyphs like </> and { } on buildings, fine aerial wires, red aircraft warning lights. Cinematic purple-magenta lit clouds on the right horizon bleed into cobalt night sky above with scattered tiny stars. Beautiful distant winding traffic trails far below. Moody dark foreground rooftop with thin puddles reflecting vivid cyan and pink light.
+Composition: strongly asymmetric. Leave the LEFT ~40% dark deep navy negative space for menu text to be added later, using a very dark nearby tower in shadow and natural dark gradient. Light and detail concentrated from the middle through the right, with gorgeous contrast between the dark figure and luminous city mist behind them. Immersive dramatic scale. High fidelity, polished painterly realism, sharp, saturated luminous color in darkness.
+Avoid: lettering, readable words, game titles, text overlays, watermarks, badges, UI elements, borders, daylight, giant moon, extra characters, closeup, crowd, heavy rain, blur.
